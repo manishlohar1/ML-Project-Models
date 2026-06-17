@@ -1,0 +1,85 @@
+SECTION 1: LINEAR REGRESSION
+
+Q1. C. Predicting Continuous Values
+Q2. A. y = mx + c
+Q3. A. Continuous
+Q4. B. Linear Regression
+Q5. C. Accuracy
+Q6. B. Goodness of Fit
+Q7. B. Perfect Fit
+Q8. A. Actual − Predicted
+Q9. A. Linearity
+Q10. A. Feature Correlation
+
+SECTION 2: POLYNOMIAL REGRESSION
+
+Q11. A. Linear Relationship Exists
+Q12. B. Curve
+Q13. B. Overfitting
+Q14. C. Linear Regression
+Q15. B. Polynomial Feature
+
+SECTION 3: RIDGE & LASSO
+
+Q16. B. L2 Penalty
+Q17. A. L1 Penalty
+Q18. B. Lasso
+Q19. A. Variance
+Q20. B. Overfitting
+
+SECTION 4: LOGISTIC REGRESSION
+
+Q21. B. Classification
+Q22. B. 0 to 1
+Q23. B. Sigmoid
+Q24. C. 0.5
+Q25. A. Probability
+
+SECTION 5: DECISION TREE
+
+Q26. B. Entropy/Gini
+Q27. B. First Split
+Q28. A. Final Output
+Q29. B. Overfitting
+Q30. A. Purity
+
+SECTION 6: RANDOM FOREST
+
+Q31. B. Ensemble Method 
+Q32. A. Bagging
+Q33. A. Variance
+Q34. B. Bootstrap Samples
+Q35. A. Average/Voting
+
+SECTION 7: SVM
+
+Q36. A. Support Vector Machine
+Q37. B. Margin
+Q38. A. Boundary Points
+Q39. B. Nonlinear Separation
+Q40. A. RBF
+
+SECTION 8: KNN
+
+Q41. A. Lazy Learner
+Q42. A. Distance
+Q43. B. Euclidean
+Q44. B. High Bias 
+Q45. A. Feature Scaling
+
+SECTION 9: K-MEANS
+
+Q46. B. Unsupervised
+Q47. C. Clusters 
+Q48. A. Inertia
+Q49. C. Centroid
+Q50. B. Optimal K
+
+SECTION 13: MODEL EVALUATION
+
+Q66. A. Model Training and Evaluation
+Q67. A. 80:20
+Q68. A. Better Generalization Estimate
+Q69. A. Good Training + Poor Testing
+Q70. A. High Bias
+
